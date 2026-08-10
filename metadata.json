@@ -1,0 +1,6 @@
+{
+  "name": "MotoSafe",
+  "description": "Motosiklet Sürücü Güvenliği ve Otomatik Kaza Algılama Uygulaması",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
